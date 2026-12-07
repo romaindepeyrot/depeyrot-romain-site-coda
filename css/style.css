@@ -23,7 +23,7 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    color: var(--noir);
+    color: var(--blanc);
 }
 
 header {
@@ -52,7 +52,7 @@ main {
 }
 
 h1 {
-    color: var(--noir);
+    color: var(--blanc);
 }
 
 .grille {
