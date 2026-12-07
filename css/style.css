@@ -60,3 +60,43 @@ h1 {
     grid-template-columns: repeat(3, 1fr);
     gap: 12px;
 }
+.carte {
+    position: relative;
+    top: 10px;
+    left: 20px;
+}
+nav a,
+.bouton {
+   display: inline-block;
+   padding: 10px 20px;
+   backgroundr: var(--jaune);
+   color: var(--noir);
+   font-weight: bold;
+   text-decoration: none;
+   border: 3px solid var(--bleu-fonce);
+   border-radius: 3px solid var(--rayon);
+   cursor: pointer;
+   transition: background 0.2s, color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+nav a:hover,
+.bouton:hover {
+    background: var(--rouge)
+    color: var(var(--blanc);
+    transform: translateY(-3px);
+    box-shadow: 0 4px 0 var(--bleu-fonce);
+}
+nav a:focus-visible,
+.bouton:focus-visible {
+    outline: 4px solid var(--blanc);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 7px var(--noir);
+}
+nav a:active,
+.bouton:active {
+    transform: translateY(0);
+    box-shadow: none;
+}
+nav a.active {
+    background: var(--blanc)
+    color: var(var(--bleu-fonce)
+}
