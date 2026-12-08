@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Sonic Café</title>
         <link rel="stylesheet" href="css/style.css">
+        <script src="script.js" defer></script>
     </head>
 
     <body>
@@ -12,13 +13,17 @@
             <img src="img/logo.png" alt="Logo Sonic Café" width="500"
                 style="display: block; margin: auto; max-width: 100%;">
 
-            <nav style="text-align: center;">
+            <button id="burger">☰ Menu</button>
+
+            <nav id="menu" class="menu" style="text-align: center;">
                 <a href="A.html" class="active">Accueil</a>
                 <a href="p.html">Présentation</a>
                 <a href="contact.html">Contact</a>
                 <a href="faq.html">FAQ</a>
                 <a href="ytb.html" class="btn-mentions">Mentions légales</a>
             </nav>
+
+            <button id="theme" class="bouton">Changer le thème</button>
         </header>
 
         <hr>
@@ -26,12 +31,23 @@
         <main>
             <h1>Sonic Café</h1>
             <p>Bienvenue au Sonic Café.</p>
-            </div>
 
-            <section id="consoles">
+            <section id="consoles" style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
                 <a href="3ds.html">
-                    <img src="img/3ds.jpg" alt="Nintendo 3DS" width="200">
-						 <style="display: block; margin: auto;">
+                    <img src="img/3ds.jpg" alt="Nintendo 3DS" width="200"
+                         style="display: block; margin: auto;">
+                </a>
+                <a href="wiiu.html">
+                    <img src="img/wiiu.png" alt="Nintendo Wii U" width="200"
+                         style="display: block; margin: auto;">
+                </a>
+                <a href="360.html">
+                    <img src="img/360.jpg" alt="XBOX 360" width="200"
+                         style="display: block; margin: auto;">
+                </a>
+                <a href="PS3.html">
+                    <img src="img/PS3.png" alt="PlayStation 3" width="200"
+                         style="display: block; margin: auto;">            
                 </a>
             </section>
         </main>

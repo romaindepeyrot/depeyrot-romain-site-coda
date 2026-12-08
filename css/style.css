@@ -23,7 +23,7 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    color: var(--blanc);
+    color: var(--noir);
 }
 
 header {
@@ -49,10 +49,11 @@ main {
     max-width: 1000px;
     margin: auto;
     padding: 24px;
+    background: var(--fond);
 }
 
 h1 {
-    color: var(--blanc);
+    color: var(--noir);
 }
 
 .grille {
@@ -74,14 +75,14 @@ nav a,
    font-weight: bold;
    text-decoration: none;
    border: 3px solid var(--bleu-fonce);
-   border-radius: 3px solid var(--rayon);
+   border-radius: var(--rayon);
    cursor: pointer;
    transition: background 0.2s, color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
 nav a:hover,
 .bouton:hover {
-    background: var(--rouge)
-    color: var(var(--blanc);
+    background: var(--rouge);
+    color: var(--blanc);
     transform: translateY(-3px);
     box-shadow: 0 4px 0 var(--bleu-fonce);
 }
@@ -97,6 +98,42 @@ nav a:active,
     box-shadow: none;
 }
 nav a.active {
-    background: var(--blanc)
-    color: var(var(--bleu-fonce)
+    background: var(--blanc);
+    color: var(--bleu-fonce);
+}
+#burger {
+    display: none;
+    background: var(--jaune);
+    color: var(--noir);
+    border: 3px solid var(--bleu-fonce);
+    border-radius: var(--rayon);
+    padding: 8px 14px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+@media (max-width: 767px) {
+    #burger { display: block; margin: 12px auto 0; }
+    .menu { display: none; flex-direction: column; align-items: stretch; text-align: center; }
+    .menu.ouverte { display: flex; margin-top: 16px; }
+}
+#theme {
+    display: block;
+    margin: 12px auto 0;
+}
+footer {
+    background: var(--fond);
+}
+body.dark {
+    background: var(--noir);
+    color: var(--blanc);
+}
+body.dark header {
+    background: var(--bleu-fonce);
+}
+body.dark main,
+body.dark footer {
+    background: var(--noir);
+}
+body.dark h1 {
+    color: var(--blanc);
 }
