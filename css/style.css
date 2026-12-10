@@ -61,10 +61,39 @@ h1 {
     grid-template-columns: repeat(3, 1fr);
     gap: 12px;
 }
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
 .carte {
-    position: relative;
-    top: 10px;
-    left: 20px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    background: var(--blanc);
+    color: var(--noir);
+    padding: 16px;
+    border-radius: var(--rayon);
+    text-align: center;
+    
+}
+
+.carte img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.carte .lien {
+    margin-top: auto;
+    background: #4b00eb;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    text-decoration: none;
 }
 nav a,
 .bouton {
@@ -136,4 +165,50 @@ body.dark footer {
 }
 body.dark h1 {
     color: var(--blanc);
+}
+.galerie {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap : 20px;
+}
+@media (max-width: 900px) {
+    .galerie {
+        grid-template-columns: repeat (2, 1fr)
+    }
+}
+@media (max-width: 600px) {
+    .galerie {
+        grid-template-columns: 1fr;
+    }
+}
+.galerie img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+.carte {
+    transition: transform 0.3s ease;
+}
+
+.carte:hover {
+    transform: translateY(-8px);
+}
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+.carte .lien {
+    animation: pulse 2s infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+    .carte .lien { animation: none; }
+    .carte { transition: none; }
+}
+.video {
+    display: block;
+    margin: 24px auto;
+    width: 700px;
+    max-width: 100%;
+    border-radius: var(--rayon);
 }
